@@ -56,6 +56,23 @@
     ]
   },
   {
+    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/fuel.png?v=34",
+    "id": "fuel",
+    "name": "Fuel",
+    "package": "com.andrew.fuel",
+    "versionCode": 34,
+    "versionName": "1.34",
+    "size": 6475417,
+    "date": "12/12/2026",
+    "url": "https://github.com/faneandrew-dev/fane-store/releases/download/fuel/fuel.apk",
+    "desc": "Daily routine, calorie tracking with barcode scan, and body tracking.",
+    "color": "#ff7a1a",
+    "letter": "F",
+    "changelog": [
+      "Added to Fane Store."
+    ]
+  },
+  {
     "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/golf.png?v=24",
     "id": "golf",
     "name": "Golf",
