@@ -56,6 +56,23 @@
     ]
   },
   {
+    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/golf.png?v=24",
+    "id": "golf",
+    "name": "Golf",
+    "package": "uk.co.fanecleaning.golf",
+    "versionCode": 24,
+    "versionName": "0.24",
+    "size": 2094717,
+    "date": "12/12/2026",
+    "url": "https://github.com/faneandrew-dev/fane-store/releases/download/golf/golf.apk",
+    "desc": "Golf GPS for the trolley: distances, shot tracking, scorecards and handicap.",
+    "color": "#2f6a2c",
+    "letter": "G",
+    "changelog": [
+      "Caddy now follows the fairway line instead of aiming straight at the pin."
+    ]
+  },
+  {
     "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/opulence-hair.png?v=5",
     "id": "opulence-hair",
     "name": "Opulence Hair",
