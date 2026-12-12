@@ -22,18 +22,18 @@
     "id": "fane-planner",
     "name": "Fane Planner",
     "package": "uk.co.fanecleaning.planner",
-    "versionCode": 173,
-    "versionName": "3.67",
-    "size": 285587,
+    "versionCode": 174,
+    "versionName": "3.68",
+    "size": 285527,
     "date": "12/12/2026",
     "url": "https://github.com/faneandrew-dev/fane-store/releases/download/fane-planner/fane-planner.apk",
     "desc": "Fane Cleaning round planner: jobs, customers, payments, messages and marketing.",
     "color": "#2f7bd0",
     "letter": "F",
     "changelog": [
+      "Family Hub calendar sends small days again; Water round still left out",
       "Family Hub calendar ignores jobs in the Water round",
-      "Family Hub calendar ignores tiny days such as a stray 15 minute job on a day off",
-      "Family Hub calendar fix: booked days now send too"
+      "Family Hub calendar ignores tiny days such as a stray 15 minute job on a day off"
     ]
   },
   {
