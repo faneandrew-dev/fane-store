@@ -107,20 +107,21 @@
     ]
   },
   {
-    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/night-sky.png?v=2",
+    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/night-sky.png?v=3",
     "id": "night-sky",
     "name": "Night Sky",
     "package": "com.fane.nightsky",
-    "versionCode": 2,
-    "versionName": "1.2",
-    "size": 3795212,
+    "versionCode": 3,
+    "versionName": "1.3",
+    "size": 3826027,
     "date": "12/12/2026",
     "url": "https://github.com/faneandrew-dev/fane-store/releases/download/night-sky/night-sky.apk",
     "desc": "Night sky guide using your camera and location.",
     "color": "#1a2a5a",
     "letter": "N",
     "changelog": [
-      "Added to Fane Store."
+      "New telescope app icon.",
+      "Sky and Events tabs, with alerts for big astronomy events."
     ]
   },
   {
