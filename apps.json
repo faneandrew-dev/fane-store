@@ -22,18 +22,18 @@
     "id": "fane-planner",
     "name": "Fane Planner",
     "package": "uk.co.fanecleaning.planner",
-    "versionCode": 170,
-    "versionName": "3.64",
-    "size": 285319,
+    "versionCode": 171,
+    "versionName": "3.65",
+    "size": 285347,
     "date": "12/12/2026",
     "url": "https://github.com/faneandrew-dev/fane-store/releases/download/fane-planner/fane-planner.apk",
     "desc": "Fane Cleaning round planner: jobs, customers, payments, messages and marketing.",
     "color": "#2f7bd0",
     "letter": "F",
     "changelog": [
+      "Family Hub calendar fix: booked days now send too",
       "Family Hub calendar: your work days appear in the family calendar as At work",
-      "Paid in cash? question when you mark a job done for a customer whose last payment was cash",
-      "Reply to emails and texts from the Messages tab, with an AI reply button"
+      "Paid in cash? question when you mark a job done for a customer whose last payment was cash"
     ]
   },
   {
