@@ -33,6 +33,24 @@
     ]
   },
   {
+    "id": "fane-planner",
+    "name": "Fane Planner",
+    "package": "uk.co.fanecleaning.planner",
+    "versionCode": 169,
+    "versionName": "3.63",
+    "size": 282675,
+    "date": "12/12/2026",
+    "url": "https://github.com/faneandrew-dev/fane-store/releases/download/fane-planner/fane-planner.apk",
+    "desc": "Fane Cleaning round planner: jobs, customers, payments, messages and marketing.",
+    "color": "#2f7bd0",
+    "letter": "F",
+    "changelog": [
+      "Paid in cash? question when you mark a job done for a customer whose last payment was cash",
+      "Reply to emails and texts from the Messages tab, with an AI reply button",
+      "Write off debt as a tab on the Record payment screen"
+    ]
+  },
+  {
     "id": "store",
     "name": "Fane Store",
     "package": "uk.co.fanecleaning.store",
