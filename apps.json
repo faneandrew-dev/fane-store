@@ -20,6 +20,23 @@
     ]
   },
   {
+    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/family-map.png?v=10",
+    "id": "family-map",
+    "name": "Family Map",
+    "package": "com.andrew.familymap",
+    "versionCode": 10,
+    "versionName": "1.10",
+    "size": 5080913,
+    "date": "12/12/2026",
+    "url": "https://github.com/faneandrew-dev/fane-store/releases/download/family-map/family-map.apk",
+    "desc": "Share locations with the family on a map.",
+    "color": "#2f7bd0",
+    "letter": "M",
+    "changelog": [
+      "Added to Fane Store."
+    ]
+  },
+  {
     "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/fane-planner.png?v=174",
     "id": "fane-planner",
     "name": "Fane Planner",
