@@ -1,5 +1,19 @@
 [
   {
+    "id": "aldishop",
+    "name": "Aldishop",
+    "package": "uk.co.fane.aldishop",
+    "versionCode": 2,
+    "versionName": "1.1",
+    "size": 30079,
+    "date": "12/12/2026",
+    "url": "https://github.com/faneandrew-dev/fane-store/releases/download/aldishop/aldishop.apk",
+    "desc": "",
+    "color": "#2f7bd0",
+    "letter": "A",
+    "changelog": []
+  },
+  {
     "id": "store",
     "name": "Fane Store",
     "package": "uk.co.fanecleaning.store",
