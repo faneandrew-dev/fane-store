@@ -36,18 +36,16 @@
     "id": "store",
     "name": "Fane Store",
     "package": "uk.co.fanecleaning.store",
-    "versionCode": 1,
-    "versionName": "1.0.0",
-    "size": 35504,
+    "versionCode": 2,
+    "versionName": "1.1.0",
+    "size": 35584,
     "date": "12/12/2026",
     "url": "https://github.com/faneandrew-dev/fane-store/releases/download/store/store.apk",
     "desc": "The family app store. Download your apps and keep them up to date.",
     "color": "#1f9d8a",
     "letter": "S",
     "changelog": [
-      "First version of Fane Store",
-      "Apps, Updates and Settings tabs",
-      "Installs and updates apps from the Fane Store list"
+      "Small apps now show their size in KB instead of 0 MB"
     ]
   }
 ]
