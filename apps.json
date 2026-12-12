@@ -19,6 +19,7 @@
     ]
   },
   {
+    "icon": "",
     "id": "fane-planner",
     "name": "Fane Planner",
     "package": "uk.co.fanecleaning.planner",
