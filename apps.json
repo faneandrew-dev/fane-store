@@ -122,5 +122,22 @@
     "changelog": [
       "Latest build."
     ]
+  },
+  {
+    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/tv-remote.png?v=8",
+    "id": "tv-remote",
+    "name": "TV Remote",
+    "package": "uk.co.fane.tvremote",
+    "versionCode": 8,
+    "versionName": "0.8",
+    "size": 1451977,
+    "date": "12/12/2026",
+    "url": "https://github.com/faneandrew-dev/fane-store/releases/download/tv-remote/tv-remote.apk",
+    "desc": "Remote control for the Samsung TV.",
+    "color": "#4f8cff",
+    "letter": "T",
+    "changelog": [
+      "Added to Fane Store."
+    ]
   }
 ]
