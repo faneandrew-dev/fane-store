@@ -20,7 +20,7 @@
     ]
   },
   {
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/fane-planner.png?v=174",
     "id": "fane-planner",
     "name": "Fane Planner",
     "package": "uk.co.fanecleaning.planner",
