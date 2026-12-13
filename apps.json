@@ -127,13 +127,13 @@
     ]
   },
   {
-    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/opulence-hair.png?v=10",
+    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/opulence-hair.png?v=11",
     "id": "opulence-hair",
     "name": "Opulence Hair",
     "package": "uk.co.opulencehair.planner",
-    "versionCode": 10,
-    "versionName": "0.9.1",
-    "size": 5398752,
+    "versionCode": 11,
+    "versionName": "0.10",
+    "size": 5401512,
     "date": "13/12/2026",
     "url": "https://github.com/faneandrew-dev/fane-store/releases/download/opulence-hair/opulence-hair.apk",
     "desc": "Opulence Hair planner for bookings and clients.",
