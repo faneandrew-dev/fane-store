@@ -107,13 +107,13 @@
     ]
   },
   {
-    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/night-sky.png?v=11",
+    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/night-sky.png?v=12",
     "id": "night-sky",
     "name": "Night Sky",
     "package": "com.fane.nightsky",
-    "versionCode": 11,
-    "versionName": "1.11",
-    "size": 3830684,
+    "versionCode": 12,
+    "versionName": "1.12",
+    "size": 3831094,
     "date": "13/12/2026",
     "url": "https://github.com/faneandrew-dev/fane-store/releases/download/night-sky/night-sky.apk",
     "desc": "Night sky guide using your camera and location.",
