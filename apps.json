@@ -37,13 +37,13 @@
     ]
   },
   {
-    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/fane-planner.png?v=170",
+    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/fane-planner.png?v=175",
     "id": "fane-planner",
     "name": "Fane Planner",
     "package": "uk.co.fanecleaning.planner",
-    "versionCode": 170,
-    "versionName": "3.64",
-    "size": 283099,
+    "versionCode": 175,
+    "versionName": "3.69",
+    "size": 285919,
     "date": "15/12/2026",
     "url": "https://github.com/faneandrew-dev/fane-store/releases/download/fane-planner/fane-planner.apk",
     "desc": "Fane Cleaning round planner: jobs, customers, payments, messages and marketing.",
@@ -51,8 +51,8 @@
     "letter": "F",
     "changelog": [
       "Tell reminded customers: text only the customers who were sent a reminder for a day, if you cannot make it",
-      "Paid in cash? question when you mark a job done for a customer whose last payment was cash",
-      "Reply to emails and texts from the Messages tab, with an AI reply button"
+      "Family Hub calendar sends small days again; Water round still left out",
+      "Family Hub calendar ignores jobs in the Water round"
     ]
   },
   {
