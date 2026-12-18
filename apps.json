@@ -37,22 +37,22 @@
     ]
   },
   {
-    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/fane-planner.png?v=177",
+    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/fane-planner.png?v=178",
     "id": "fane-planner",
     "name": "Fane Planner",
     "package": "uk.co.fanecleaning.planner",
-    "versionCode": 177,
-    "versionName": "3.71",
-    "size": 286303,
-    "date": "17/12/2026",
+    "versionCode": 178,
+    "versionName": "3.72",
+    "size": 287071,
+    "date": "18/12/2026",
     "url": "https://github.com/faneandrew-dev/fane-store/releases/download/fane-planner/fane-planner.apk",
     "desc": "Fane Cleaning round planner: jobs, customers, payments, messages and marketing.",
     "color": "#2f7bd0",
     "letter": "F",
     "changelog": [
+      "Reports: This Month progress, customer value per month, payments received this month",
       "Bank payments show the customer's balance next to the suggested customer",
-      "Tell reminded customers: text only the customers who were sent a reminder for a day, if you cannot make it",
-      "Family Hub calendar sends small days again; Water round still left out"
+      "Tell reminded customers: text only the customers who were sent a reminder for a day, if you cannot make it"
     ]
   },
   {
