@@ -1,5 +1,22 @@
 [
   {
+    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/budget.png?v=40",
+    "id": "budget",
+    "name": "Budget",
+    "package": "uk.co.fane.budget",
+    "versionCode": 40,
+    "versionName": "4.0.8",
+    "size": 45995,
+    "date": "18/12/2026",
+    "url": "https://github.com/faneandrew-dev/fane-store/releases/download/budget/budget.apk",
+    "desc": "Bills, savings pots and monthly income, all in one place.",
+    "color": "#0b6b63",
+    "letter": "B",
+    "changelog": [
+      "Cash placed in one month's plan stays used in the next."
+    ]
+  },
+  {
     "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/family-hub.png?v=22",
     "id": "family-hub",
     "name": "Family Hub",
