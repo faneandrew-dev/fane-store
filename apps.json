@@ -17,6 +17,23 @@
     ]
   },
   {
+    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/chord-viewer.png?v=1",
+    "id": "chord-viewer",
+    "name": "Chord Viewer",
+    "package": "com.fane.chordviewer",
+    "versionCode": 1,
+    "versionName": "1.1",
+    "size": 37936,
+    "date": "26/12/2026",
+    "url": "https://github.com/faneandrew-dev/fane-store/releases/download/chord-viewer/chord-viewer.apk",
+    "desc": "Find songs on Chordie and fill in missing chords.",
+    "color": "#1f5f8b",
+    "letter": "C",
+    "changelog": [
+      "First version: songs by decade, favourites, Chordie search and Fill in chords."
+    ]
+  },
+  {
     "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/family-hub.png?v=31",
     "id": "family-hub",
     "name": "Family Hub",
