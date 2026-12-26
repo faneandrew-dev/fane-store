@@ -1,18 +1,19 @@
 [
   {
-    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/beam.png?v=1",
+    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/beam.png?v=2",
     "id": "beam",
     "name": "Beam",
     "package": "uk.fane.beam",
-    "versionCode": 1,
-    "versionName": "1.0.0",
-    "size": 41191,
+    "versionCode": 2,
+    "versionName": "1.1.0",
+    "size": 42059,
     "date": "26/12/2026",
     "url": "https://github.com/faneandrew-dev/fane-store/releases/download/beam/beam.apk",
     "desc": "Play or save phone videos on the Fire Stick.",
     "color": "#e8590c",
     "letter": "B",
     "changelog": [
+      "1.1.0: slider to jump to any point in a video.",
       "First version."
     ]
   },
