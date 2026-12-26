@@ -1,0 +1,83 @@
+# Add this as the LAST step of an app's build job (indent to match the other steps).
+# It needs NO secret. Also add this near the top of the workflow file, if it is not there already:
+#
+#   permissions:
+#     contents: write
+#
+# The app repo needs store-listing.json (id, name, letter, color, desc, changelog) and, ideally,
+# store-icon.png in its root. Set PROJ to the folder that holds app/build.gradle, and STORE_APK to the
+# APK path (a glob is fine). For Capacitor apps with no versionCode in the project, also set STORE_PKG,
+# STORE_CODE and STORE_VNAME (see the Fuel build for the pattern).
+#
+# The Fane Store collector (fane-store/.github/workflows/collect.yml) picks the result up within ~10 minutes.
+      - name: Publish to Fane Store
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROJ: .
+          STORE_APK: app/build/outputs/apk/release/*.apk
+        run: |
+          python3 - <<'PYEOF'
+          import glob, hashlib, json, os, re, subprocess, zipfile
+
+          ws = os.environ["GITHUB_WORKSPACE"]
+          proj = ws + "/" + os.environ["PROJ"]
+          repo = os.environ["GITHUB_REPOSITORY"]
+
+          def run(*cmd):
+              subprocess.run(cmd, check=True)
+
+          gradle = open(proj + "/app/build.gradle").read() if os.path.exists(proj + "/app/build.gradle") else ""
+          pkg = os.environ.get("STORE_PKG") or re.search(r"applicationId\s*=?\s*['\"]([^'\"]+)", gradle).group(1)
+          code = int(os.environ.get("STORE_CODE") or re.search(r"versionCode\s*=?\s*(\d+)", gradle).group(1))
+          vname = os.environ.get("STORE_VNAME") or re.search(r"versionName\s*=?\s*['\"]([^'\"]+)", gradle).group(1)
+
+          listing = json.load(open(ws + "/store-listing.json")) if os.path.exists(ws + "/store-listing.json") else {}
+          app_id = listing.get("id") or pkg.split(".")[-1]
+          name = listing.get("name") or app_id.replace("-", " ").title()
+
+          apk = sorted(glob.glob(proj + "/" + os.environ["STORE_APK"]))[0]
+          out = "/tmp/storebuild"
+          os.makedirs(out, exist_ok=True)
+          staged = out + "/" + app_id + ".apk"
+          run("cp", apk, staged)
+
+          icon_src = None
+          for cand in (proj + "/store-icon.png", ws + "/store-icon.png"):
+              if os.path.exists(cand):
+                  icon_src = cand
+                  break
+          if not icon_src:
+              best = None
+              with zipfile.ZipFile(apk) as z:
+                  for item in z.infolist():
+                      n = item.filename.lower()
+                      if (n.startswith("res/") and n.endswith(".png") and "ic_launcher" in n
+                              and "foreground" not in n and "background" not in n and "round" not in n):
+                          if best is None or item.file_size > best[1]:
+                              best = (item.filename, item.file_size)
+                  if best:
+                      open(out + "/found-icon.png", "wb").write(z.read(best[0]))
+                      icon_src = out + "/found-icon.png"
+          files = [staged]
+          if icon_src:
+              run("cp", icon_src, out + "/icon.png")
+              files.append(out + "/icon.png")
+
+          meta = {
+              "id": app_id, "name": name, "package": pkg,
+              "versionCode": code, "versionName": vname,
+              "sha256": hashlib.sha256(open(staged, "rb").read()).hexdigest(),
+              "desc": listing.get("desc", ""),
+              "color": listing.get("color", "#2f7bd0"),
+              "letter": listing.get("letter", name[:1].upper()),
+              "changelog": listing.get("changelog", []),
+          }
+          json.dump(meta, open(out + "/store-meta.json", "w"), indent=2)
+          files.append(out + "/store-meta.json")
+
+          if subprocess.run(["gh", "release", "view", "store-build", "-R", repo], capture_output=True).returncode != 0:
+              run("gh", "release", "create", "store-build", "-R", repo, "--title", "Fane Store build",
+                  "--notes", "Latest build for Fane Store. Made automatically.")
+          run("gh", "release", "upload", "store-build", *files, "-R", repo, "--clobber")
+          print("Ready for the store:", name, vname)
+          PYEOF

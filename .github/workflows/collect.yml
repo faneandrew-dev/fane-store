@@ -1,0 +1,37 @@
+name: Collect new app builds
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: collect
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect
+        env:
+          GH_TOKEN: ${{ secrets.APPS_TOKEN }}
+          STORE_WRITE_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "No APPS_TOKEN secret set yet, so nothing to do."
+            exit 0
+          fi
+          python3 scripts/collect.py
+      - name: Save the new list
+        run: |
+          if [ -f /tmp/commit-message.txt ]; then
+            git config user.name "Fane Store bot"
+            git config user.email "bot@users.noreply.github.com"
+            git add -A
+            git commit -m "$(cat /tmp/commit-message.txt)"
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && break
+              sleep 5
+            done
+          fi
