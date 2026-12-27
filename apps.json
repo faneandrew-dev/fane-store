@@ -1,18 +1,19 @@
 [
   {
-    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/beam.png?v=7",
+    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/beam.png?v=8",
     "id": "beam",
     "name": "Beam",
     "package": "uk.fane.beam",
-    "versionCode": 7,
-    "versionName": "1.6.0",
-    "size": 63679,
+    "versionCode": 8,
+    "versionName": "1.7.0",
+    "size": 68659,
     "date": "27/12/2026",
     "url": "https://github.com/faneandrew-dev/fane-store/releases/download/beam/beam.apk",
     "desc": "Play or save phone videos on the Fire Stick.",
     "color": "#e8590c",
     "letter": "B",
     "changelog": [
+      "1.7.0: volume, mute and lock screen controls.",
       "1.6.0: Samsung TV carries on from where you stopped.",
       "1.5.0: play videos on a Samsung TV.",
       "1.4.0: sound when mirroring.",
