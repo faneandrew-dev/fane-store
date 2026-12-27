@@ -225,19 +225,22 @@
     ]
   },
   {
-    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/piano-practice.png?v=2",
+    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/piano-practice.png?v=3",
     "id": "piano-practice",
     "name": "Piano Practice",
     "package": "com.fane.pianopractice",
-    "versionCode": 2,
-    "versionName": "1.2",
-    "size": 22154,
+    "versionCode": 3,
+    "versionName": "1.3",
+    "size": 26450,
     "date": "27/12/2026",
     "url": "https://github.com/faneandrew-dev/fane-store/releases/download/piano-practice/piano-practice.apk",
     "desc": "Play along on your piano. The app listens and shows you how you did.",
     "color": "#00875f",
     "letter": "P",
     "changelog": [
+      "Your own songs can now be practised with every note and chord.",
+      "Flats now show as flats.",
+      "Full-length nursery rhymes, with Easy, Medium and Hard levels and a left hand.",
       "Words under the notes for the nursery rhymes.",
       "First version: lessons, nursery rhymes, listening to your piano, and your own MusicXML or MIDI files."
     ]
