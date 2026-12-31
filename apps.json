@@ -25,13 +25,13 @@
     ]
   },
   {
-    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/budget.png?v=49",
+    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/budget.png?v=50",
     "id": "budget",
     "name": "Budget",
     "package": "uk.co.fane.budget",
-    "versionCode": 49,
-    "versionName": "4.4.2",
-    "size": 48499,
+    "versionCode": 50,
+    "versionName": "4.4.3",
+    "size": 48511,
     "date": "31/12/2026",
     "url": "https://github.com/faneandrew-dev/fane-store/releases/download/budget/budget.apk",
     "desc": "Bills, savings pots and monthly income, all in one place.",
