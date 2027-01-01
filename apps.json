@@ -77,13 +77,13 @@
     ]
   },
   {
-    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/family-hub.png?v=39",
+    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/family-hub.png?v=40",
     "id": "family-hub",
     "name": "Family Hub",
     "package": "uk.co.fane.aldishop",
-    "versionCode": 39,
-    "versionName": "3.18",
-    "size": 41243987,
+    "versionCode": 40,
+    "versionName": "3.19",
+    "size": 41244855,
     "date": "01/01/2027",
     "url": "https://github.com/faneandrew-dev/fane-store/releases/download/family-hub/family-hub.apk",
     "desc": "Family shopping lists, recipes, a week meal planner and reusable essentials lists, with Aldi prices.",
