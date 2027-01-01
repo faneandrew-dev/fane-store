@@ -252,12 +252,12 @@
     ]
   },
   {
-    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/piano-practice.png?v=20",
+    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/piano-practice.png?v=21",
     "id": "piano-practice",
     "name": "Piano Practice",
     "package": "com.fane.pianopractice",
-    "versionCode": 20,
-    "versionName": "1.20",
+    "versionCode": 21,
+    "versionName": "1.21",
     "size": 36620429,
     "date": "01/01/2027",
     "url": "https://github.com/faneandrew-dev/fane-store/releases/download/piano-practice/piano-practice.apk",
@@ -265,7 +265,8 @@
     "color": "#00875f",
     "letter": "P",
     "changelog": [
-      "Sheets: the ABC button writes the note letters on the music.",
+      "Sheets: the keyboard button is now Piano, and the note letters button is Keys.",
+      "Sheets: a new button writes the note letters on the music.",
       "Sheets: tap any bar and Play it starts from there.",
       "Plug your piano in with a USB cable and the app reads the exact keys you press.",
       "Performance mode is stricter: it wants most of a chord, skips ahead far less, and shows what it heard.",
