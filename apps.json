@@ -1,18 +1,19 @@
 [
   {
-    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/beam.png?v=11",
+    "icon": "https://raw.githubusercontent.com/faneandrew-dev/fane-store/main/icons/beam.png?v=12",
     "id": "beam",
     "name": "Beam",
     "package": "uk.fane.beam",
-    "versionCode": 11,
-    "versionName": "1.10.0",
-    "size": 88555,
+    "versionCode": 12,
+    "versionName": "1.11.0",
+    "size": 88635,
     "date": "01/01/2027",
     "url": "https://github.com/faneandrew-dev/fane-store/releases/download/beam/beam.apk",
     "desc": "Play or save phone videos on the Fire Stick.",
     "color": "#e8590c",
     "letter": "B",
     "changelog": [
+      "1.11.0: best-matching subtitles listed first, part-only ones hidden.",
       "1.10.0: find and download subtitles inside the app.",
       "1.9.0: subtitles, and copy a video's name.",
       "1.8.0: a queue that carries on over several days.",
